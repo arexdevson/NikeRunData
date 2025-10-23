@@ -1,0 +1,37 @@
+
+version: 2
+sources:
+  - name: PipelineCommodities
+    schema: public
+    tables:
+    - name: corridas_nike_formatado
+      description: "Tabela que contém dados históricos de corridas"
+      columns:
+      - name: Arquivo
+        description: "Arquivo analisado"
+      - name: Nome da Corrida
+        description: "Corrida identificada"
+      - name: Local
+        description: "Localização onde foi a corrida"
+      - name: Clima
+        description: "Clima analisado"
+      - name: Temperatura (°C)
+        description: "Temperatura do ambiente"
+      - name: Distância (km)
+        description: "Percurso em Km"
+      - name: Duração (min)
+        description: "Duração da corrida"
+      - name: Duração (hh:mm:ss)
+        description: "Duração corrida em HH/MM/SS"
+      - name: Ritmo médio (min/km)
+        description: "Ritmo Médio"
+      - name: Velocidade média (km/h)
+        description: "Velocidade média atingida"
+      - name: Passos
+        description: "Quantidade de passos feitos"
+      - name: Calorias (kcal)
+        description: "Calorias gastas (estimativa)"
+      - name: inicio
+        description: "Momento de inicio da corrida (data)"
+      - name: fim
+        description: "Momento de termino da corrida (data)"

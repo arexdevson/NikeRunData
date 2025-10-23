@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:gpxtpx="http://www.garmin.com/xmlschemas/TrackPointExtension/v1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" version="1.1" creator="gpx.py -- https://github.com/tkrajina/gpxpy">
+  <trk>
+    <name>terça-feira corrida matutina</name>
+    <trkseg>
+      <trkpt lat="-23.6779941" lon="-46.75652584">
+        <time>2024-02-27T09:12:05.844000Z</time>
+      </trkpt>
+      <trkpt lat="-23.6779941" lon="-46.75652584">
+        <time>2024-02-27T09:12:10.413000Z</time>
+      </trkpt>
+      <trkpt lat="-23.6779941" lon="-46.75652584">
+        <time>2024-02-27T09:12:10.419000Z</time>
+      </trkpt>
+      <trkpt lat="-23.67806499" lon="-46.75650836">
+        <time>2024-02-27T09:12:11.418000Z</time>
+      </trkpt>
+      <trkpt lat="-23.67805835" lon="-46.75640397">
+        <time>2024-02-27T09:12:18.405000Z</time>
+      </trkpt>
+      <trkpt lat="-23.67808372" lon="-46.75630019">
+        <time>2024-02-27T09:12:24.421000Z</time>
+      </trkpt>
+      <trkpt lat="-23.67808372" lon="-46.75630019">
+        <time>2024-02-27T09:23:55.425000Z</time>
+      </trkpt>
+      <trkpt lat="-23.67808372" lon="-46.75630019">
+        <time>2024-02-27T09:23:55.432000Z</time>
+      </trkpt>
+      <trkpt lat="-23.67805025" lon="-46.75639739">
+        <time>2024-02-27T09:24:00.422000Z</time>
+      </trkpt>
+      <trkpt lat="-23.67801738" lon="-46.75649199">
+        <time>2024-02-27T09:24:07.424000Z</time>
+      </trkpt>
+      <trkpt lat="-23.67801094" lon="-46.75659465">
+        <time>2024-02-27T09:24:16.422000Z</time>
+      </trkpt>
+      <trkpt lat="-23.67798461" lon="-46.75669488">
+        <time>2024-02-27T09:24:26.416000Z</time>
+      </trkpt>
+      <trkpt lat="-23.67794508" lon="-46.75679543">
+        <time>2024-02-27T09:24:35.417000Z</time>
+      </trkpt>
+      <trkpt lat="-23.67791564" lon="-46.75688927">
+        <time>2024-02-27T09:24:43.414000Z</time>
+      </trkpt>
+      <trkpt lat="-23.67788043" lon="-46.75698481">
+        <time>2024-02-27T09:24:52.424000Z</time>
+      </trkpt>
+      <trkpt lat="-23.67785742" lon="-46.75708355">
+        <time>2024-02-27T09:25:01.428000Z</time>
+      </trkpt>
+      <trkpt lat="-23.67783173" lon="-46.75718611">
+        <time>2024-02-27T09:25:10.420000Z</time>
+      </trkpt>
+      <trkpt lat="-23.67782731" lon="-46.75729121">
+        <time>2024-02-27T09:25:19.423000Z</time>
+      </trkpt>
+      <trkpt lat="-23.67776231" lon="-46.7573665">
+        <time>2024-02-27T09:25:28.421000Z</time>
+      </trkpt>
+      <trkpt lat="-23.67770396" lon="-46.75744893">
+        <time>2024-02-27T09:25:37.423000Z</time>
+      </trkpt>
+      <trkpt lat="-23.67764729" lon="-46.75753725">
+        <time>2024-02-27T09:25:47.426000Z</time>
+      </trkpt>
+      <trkpt lat="-23.67758186" lon="-46.75760616">
+        <time>2024-02-27T09:25:55.417000Z</time>
+      </trkpt>
+      <trkpt lat="-23.67752044" lon="-46.75768738">
+        <time>2024-02-27T09:26:04.417000Z</time>
+      </trkpt>
+      <trkpt lat="-23.67745291" lon="-46.75775714">
+        <time>2024-02-27T09:26:14.426000Z</time>
+      </trkpt>
+      <trkpt lat="-23.67739637" lon="-46.75784491">
+        <time>2024-02-27T09:26:23.415000Z</time>
+      </trkpt>
+      <trkpt lat="-23.67734352" lon="-46.75792873">
+        <time>2024-02-27T09:26:32.427000Z</time>
+      </trkpt>
+      <trkpt lat="-23.67729249" lon="-46.75801508">
+        <time>2024-02-27T09:26:41.412000Z</time>
+      </trkpt>
+      <trkpt lat="-23.6772425" lon="-46.75810163">
+        <time>2024-02-27T09:26:51.422000Z</time>
+      </trkpt>
+      <trkpt lat="-23.6772425" lon="-46.75810163">
+        <time>2024-02-27T09:27:49.422000Z</time>
+      </trkpt>
+      <trkpt lat="-23.6772425" lon="-46.75810163">
+        <time>2024-02-27T09:27:49.429000Z</time>
+      </trkpt>
+      <trkpt lat="-23.67714923" lon="-46.75810897">
+        <time>2024-02-27T09:27:51.417000Z</time>
+      </trkpt>
+      <trkpt lat="-23.67705401" lon="-46.75813749">
+        <time>2024-02-27T09:28:01.417000Z</time>
+      </trkpt>
+      <trkpt lat="-23.67701423" lon="-46.75804123">
+        <time>2024-02-27T09:28:07.403000Z</time>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>
